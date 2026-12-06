@@ -22,7 +22,7 @@ My name is Manuel, and I am a software engineer. I have a passion for all things
 
 * 🌍  I'm based in Barcelona Spain
 * 🖥️  See my portfolio at [My Portfolio](http://manuel-garcia-nieto.is-a.dev/)
-* ✉️  You can contact me at [mgarcianieto@proton.me](mailto:mgarcianieto@proton.me)
+* ✉️  You can contact me at [manuel.garcia@coetic.cat](mailto:manuel.garcia@coetic.cat)
 * 🚀  I'm currently pursuing a [University Master’s Degree in Computer Engineering at the Universitat Oberta de Catalunya (UOC).](http://manuel-garcia-nieto.onrender.com/)
 * 🧠  I'm learning AWS and Cibersecurity during the summer 2026. 
 * 🤝  I'm open to collaborating on interesting projects
